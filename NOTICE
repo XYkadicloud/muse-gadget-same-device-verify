@@ -1,0 +1,9 @@
+Muse Gadget Same-Device Verify
+Copyright 2026 contributors
+
+This project includes and adapts code from:
+- muse-gadget-everywhere (https://github.com/hypery11/muse-gadget-everywhere), Apache-2.0
+- Muse Gadget SDK (https://github.com/meta/muse-gadget-sdk), Apache-2.0
+  vendored unmodified under vendor/muse-gadget-sdk/linux/src/musegadget
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
